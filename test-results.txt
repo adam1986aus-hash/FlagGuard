@@ -1,0 +1,24 @@
+test_api_adapter (test_guard.Guard.test_api_adapter) ... ok
+test_bad_approval (test_guard.Guard.test_bad_approval) ... ok
+test_bool_number (test_guard.Guard.test_bool_number) ... ok
+test_duplicate_json (test_guard.Guard.test_duplicate_json) ... ok
+test_duplicate_rows (test_guard.Guard.test_duplicate_rows) ... ok
+test_environment_binding (test_guard.Guard.test_environment_binding) ... ok
+test_exact (test_guard.Guard.test_exact) ... ok
+test_http_transport_failure_exit_two (test_guard.Guard.test_http_transport_failure_exit_two) ... ok
+test_invalid_local_port (test_guard.Guard.test_invalid_local_port) ... ok
+test_live_rejects_same_environment_or_key (test_guard.Guard.test_live_rejects_same_environment_or_key) ... ok
+test_live_review_fresh (test_guard.Guard.test_live_review_fresh) ... ok
+test_loopback (test_guard.Guard.test_loopback) ... ok
+test_loopback_proxy_disabled (test_guard.Guard.test_loopback_proxy_disabled) ... ok
+test_malformed (test_guard.Guard.test_malformed) ... ok
+test_no_drift (test_guard.Guard.test_no_drift) ... ok
+test_remove (test_guard.Guard.test_remove) ... ok
+test_stale_before (test_guard.Guard.test_stale_before) ... ok
+test_utf8_snapshot_on_legacy_locale (test_guard.Guard.test_utf8_snapshot_on_legacy_locale) ... ok
+test_values_redacted (test_guard.Guard.test_values_redacted) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.037s
+
+OK

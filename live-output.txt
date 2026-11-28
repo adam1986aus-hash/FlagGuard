@@ -1,0 +1,14 @@
+Connected to the disposable self-hosted Flagsmith project.
+$ flagguard live-review staging production-demo
+Decision: review_required    |    Exit: 1
+Two differences: checkout_v2 and emergency_kill_switch.
+Plan fingerprint: c349dd9dc4f707f6…
+Supply the fingerprint from the reviewed plan.
+$ flagguard live-review staging production-demo [reviewed plan ID]
+Decision: approved    |    Exit: 0
+The same plan passes. No feature flags were changed.
+Try that same approval against the reversed plan.
+$ flagguard live-review production-demo staging [reviewed plan ID]
+Decision: review_required    |    Exit: 1
+Old approval does not match the reversed plan.
+Verified: 3 fresh comparisons, 6 authenticated reads, 0 remote writes.
